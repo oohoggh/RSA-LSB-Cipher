@@ -16,7 +16,7 @@
 ```bash
 git clone https://github.com/oohoggh/RSA-LSB-Cipher
 cd rsa-lsb-cipher
-pip install flask pillow pywebview
+pip install -r requirements.txt
 python app.py
 ```
 
